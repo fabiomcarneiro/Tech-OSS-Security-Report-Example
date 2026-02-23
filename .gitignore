@@ -1,0 +1,52 @@
+# macOS / editor noise
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Secrets and local environment files
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+*.mobileprovision
+id_rsa
+id_rsa.pub
+*.secret
+*.secrets
+
+# Local tools and caches
+.cache/
+.tools/
+*.log
+*.tmp
+*.temp
+
+# Generated SBOM and report outputs
+sbom-reports/
+reports/
+
+# iOS / Swift build artifacts
+ios-sample-app/.build/
+ios-sample-app/.cache/
+ios-sample-app/.swiftpm/
+ios-sample-app/Pods/
+ios-sample-app/Carthage/Build/
+ios-sample-app/DerivedData/
+
+# Android / Gradle build artifacts
+android-sample-app/.gradle/
+android-sample-app/build/
+android-sample-app/**/build/
+android-sample-app/local.properties
+
+# Java / Maven build artifacts
+spring-boot-api/target/
+
+# Python caches (if scripts grow later)
+__pycache__/
+*.pyc

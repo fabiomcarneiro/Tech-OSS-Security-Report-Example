@@ -1,0 +1,40 @@
+PODS:
+  - Alamofire (5.9.1)
+  - FirebaseAnalytics (11.8.0)
+  - Kingfisher (7.11.0)
+  - lottie-ios (4.5.0)
+  - RealmSwift (10.54.0)
+  - RxSwift (6.9.0)
+  - SDWebImage (5.19.7)
+
+DEPENDENCIES:
+  - Alamofire (~> 5.9)
+  - Firebase/Analytics (~> 11.8)
+  - Kingfisher (~> 7.11)
+  - lottie-ios (~> 4.5)
+  - RealmSwift (~> 10.54)
+  - RxSwift (~> 6.9)
+  - SDWebImage (~> 5.19)
+
+SPEC REPOS:
+  trunk:
+    - Alamofire
+    - FirebaseAnalytics
+    - Kingfisher
+    - lottie-ios
+    - RealmSwift
+    - RxSwift
+    - SDWebImage
+
+SPEC CHECKSUMS:
+  Alamofire: ffffffffffffffffffffffffffffffffffffffff
+  FirebaseAnalytics: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+  Kingfisher: eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+  lottie-ios: 1111111111111111111111111111111111111111
+  RealmSwift: 2222222222222222222222222222222222222222
+  RxSwift: dddddddddddddddddddddddddddddddddddddddd
+  SDWebImage: cccccccccccccccccccccccccccccccccccccccc
+
+PODFILE CHECKSUM: bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+
+COCOAPODS: 1.15.2

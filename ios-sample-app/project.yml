@@ -1,0 +1,18 @@
+name: SampleIOSApp
+options:
+  bundleIdPrefix: com.example
+settings:
+  base:
+    SWIFT_VERSION: 5.0
+targets:
+  SampleIOSApp:
+    type: application
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources:
+      - SampleIOSApp
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.sampleiosapp
+        INFOPLIST_FILE: SampleIOSApp/Info.plist
+

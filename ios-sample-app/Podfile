@@ -1,0 +1,12 @@
+platform :ios, '16.0'
+use_frameworks!
+
+target 'SampleIOSApp' do
+  pod 'Alamofire', '~> 5.9'
+  pod 'RxSwift', '~> 6.9'
+  pod 'Kingfisher', '~> 7.11'
+  pod 'SDWebImage', '~> 5.19'
+  pod 'RealmSwift', '~> 10.54'
+  pod 'Firebase/Analytics', '~> 11.8'
+  pod 'lottie-ios', '~> 4.5'
+end
